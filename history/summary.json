@@ -141,16 +141,16 @@
     "url": "https://www.vercel-status.com/api/v2/status.json",
     "icon": "https://icons.duckduckgo.com/ip3/www.vercel-status.com.ico",
     "slug": "vercel",
-    "status": "down",
-    "uptime": "93.77%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "98.57%",
-    "uptimeMonth": "87.73%",
-    "uptimeYear": "93.77%",
+    "status": "up",
+    "uptime": "93.75%",
+    "uptimeDay": "98.23%",
+    "uptimeWeek": "98.32%",
+    "uptimeMonth": "87.67%",
+    "uptimeYear": "93.75%",
     "time": 151,
-    "timeDay": 104,
-    "timeWeek": 136,
-    "timeMonth": 147,
+    "timeDay": 133,
+    "timeWeek": 140,
+    "timeMonth": 148,
     "timeYear": 151,
     "dailyMinutesDown": {
       "2026-10-23": 55,
@@ -162,7 +162,7 @@
       "2026-11-18": 168,
       "2026-12-13": 24,
       "2026-12-15": 120,
-      "2026-12-17": 0
+      "2026-12-17": 25
     }
   },
   {
@@ -182,7 +182,7 @@
     "timeMonth": 83,
     "timeYear": 88,
     "dailyMinutesDown": {
-      "2026-12-17": 1212,
+      "2026-12-17": 1237,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
