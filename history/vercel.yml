@@ -1,7 +1,7 @@
 url: https://www.vercel-status.com/api/v2/status.json
-status: down
-code: 405
-responseTime: 56
-lastUpdated: 2026-12-17T20:11:31.993Z
+status: up
+code: 200
+responseTime: 191
+lastUpdated: 2026-12-17T20:36:57.863Z
 startTime: 2026-10-17T21:18:54.177Z
 generator: Upptime <https://github.com/upptime/upptime>
