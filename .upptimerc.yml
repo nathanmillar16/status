@@ -20,12 +20,26 @@ sites:
     expectedStatusCodes:
       - 200
 
+  - name: NM Software Development
+    slug: nm-software
+    url: https://nmsoftware.dev/
+    icon: https://status.nathanmillar.co.uk/nm-favicon.svg
+    expectedStatusCodes:
+      - 200
+
   - name: Client portal
     slug: client-portal
     url: https://portal.nathanmillar.co.uk/api/health
     icon: https://status.nathanmillar.co.uk/nm-favicon.svg
     expectedStatusCodes:
       - 200
+
+  # - name: NM Software portal
+  #   slug: nm-software-portal
+  #   url: https://portal.nmsoftware.dev/api/health
+  #   icon: https://status.nmsoftware.dev/nm-favicon.svg
+  #   expectedStatusCodes:
+  #     - 200
 
   - name: Meet The Millars
     slug: meet-the-millars
@@ -83,9 +97,9 @@ status-website:
   themeUrl: https://status.nathanmillar.co.uk/nathan-millar-theme.css
   logoUrl: https://status.nathanmillar.co.uk/nm-logo.svg
   faviconSvg: https://status.nathanmillar.co.uk/nm-favicon.svg
-  name: Nathan Millar Status
-  introTitle: "**All Nathan Millar systems, at a glance.**"
-  introMessage: Live availability and response-time history for Nathan Millar websites and applications. If we detect an interruption, updates will be posted here.
+  name: NM Software Status
+  introTitle: "**All NM Software systems, at a glance.**"
+  introMessage: Live availability and response-time history for NM Software Development websites and applications. If we detect an interruption, updates will be posted here.
   navbar:
     - title: Status
       href: /
@@ -95,4 +109,4 @@ status-website:
       href: https://portal.nathanmillar.co.uk/
 
 i18n:
-  footer: "Nathan Millar service monitoring · Powered by [Upptime](https://upptime.js.org) · [View source]($REPO)"
+  footer: "NM Software Development service monitoring · Powered by [Upptime](https://upptime.js.org) · [View source]($REPO)"

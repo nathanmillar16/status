@@ -18,6 +18,24 @@
     "dailyMinutesDown": {}
   },
   {
+    "name": "NM Software Development",
+    "url": "https://nmsoftware.dev/",
+    "icon": "https://status.nathanmillar.co.uk/nm-favicon.svg",
+    "slug": "nm-software",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
+  },
+  {
     "name": "Client portal",
     "url": "https://portal.nathanmillar.co.uk/api/health",
     "icon": "https://status.nathanmillar.co.uk/nm-favicon.svg",
