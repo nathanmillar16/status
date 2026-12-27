@@ -114,8 +114,6 @@ status-website:
       href: https://www.nathanmillar.co.uk/
     - title: Client portal
       href: https://portal.nathanmillar.co.uk/
-    - title: Stripe Status
-      href: https://www.stripestatus.com/
 
 i18n:
   footer: "NM Software Development service monitoring · Powered by [Upptime](https://upptime.js.org) · [View source]($REPO)"
