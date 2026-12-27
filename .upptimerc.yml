@@ -70,17 +70,22 @@ sites:
   - name: Brevo
     slug: brevo
     url: https://status.brevo.com/api/v2/status.json
-    __dangerous__body_down_if_regex_missing: '"indicator"\s*:\s*"none"'
+    __dangerous__body_down_if_regex_missing: '"indicator"\s*:\s*"(none|minor)"'
 
   - name: Vercel
     slug: vercel
     url: https://www.vercel-status.com/api/v2/status.json
-    __dangerous__body_down_if_regex_missing: '"indicator"\s*:\s*"none"'
+    __dangerous__body_down_if_regex_missing: '"indicator"\s*:\s*"(none|minor)"'
 
   - name: Cloudflare
     slug: cloudflare
     url: https://www.cloudflarestatus.com/api/v2/status.json
-    __dangerous__body_down_if_regex_missing: '"indicator"\s*:\s*"none"'
+    __dangerous__body_down_if_regex_missing: '"indicator"\s*:\s*"(none|minor)"'
+
+  - name: Stripe
+    slug: stripe
+    url: https://www.stripestatus.com/api/v2/status.json
+    __dangerous__body_down_if_regex_missing: '"indicator"\s*:\s*"(none|minor)"'
 
 # The full check includes Neon and all customer-facing applications, so run it
 # every 30 minutes to keep traffic modest and leave room for the database to
@@ -103,10 +108,14 @@ status-website:
   navbar:
     - title: Status
       href: /
+    - title: NM Software
+      href: https://nmsoftware.dev/
     - title: Nathan Millar
       href: https://www.nathanmillar.co.uk/
     - title: Client portal
       href: https://portal.nathanmillar.co.uk/
+    - title: Stripe Status
+      href: https://www.stripestatus.com/
 
 i18n:
   footer: "NM Software Development service monitoring · Powered by [Upptime](https://upptime.js.org) · [View source]($REPO)"
